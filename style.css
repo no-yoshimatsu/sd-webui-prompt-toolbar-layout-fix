@@ -1,0 +1,22 @@
+/* Copyright (C) 2026 no-yoshimatsu; SPDX-License-Identifier: AGPL-3.0-only. */
+:is(#tab_txt2img, #tab_img2img) .physton-prompt.fptlf-height-test3 > .prompt-main.fold {
+    /* Reserve the actual header, while retaining a finite folded-panel cap. */
+    max-height: var(--fptlf-header-cap-test3) !important;
+}
+:is(#tab_txt2img, #tab_img2img) .physton-prompt.fptlf-margin-test3 {
+    margin-top: 8px !important;
+    margin-bottom: 8px !important;
+}
+:is(#tab_txt2img, #tab_img2img) .physton-prompt .group-tabs > .group-header.fptlf-tabs-wrap-test3 {
+    flex-wrap: wrap !important;
+    overflow: visible !important;
+    height: auto !important;
+    max-height: none !important;
+}
+:is(#tab_txt2img, #tab_img2img) .physton-prompt .group-tabs > .group-header.fptlf-tabs-wrap-test3 > .group-tab {
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+}
