@@ -1,0 +1,42 @@
+{
+  "LICENSE": {
+    "bytes": 34520,
+    "sha256": "57c8ff33c9c0cfc3ef00e650a1cc910d7ee479a8bc509f6c9209a7c2a11399d6"
+  },
+  "PACKAGE_INFO.json": {
+    "bytes": 2524,
+    "sha256": "1e412d20e07620c06eb919bb13ec27faf0166726ef462490be00b29f184d438b"
+  },
+  "PACKAGE_REVISION": {
+    "bytes": 6,
+    "sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67"
+  },
+  "README-ja.txt": {
+    "bytes": 848,
+    "sha256": "a021e68ea71156ed5516e3c49a1b1e7bfd281e50207eab67a814272ab2aa3c23"
+  },
+  "README.md": {
+    "bytes": 6938,
+    "sha256": "da29e8472f9f9c3e24234ee60c7b55b4aa4174bc6a1b422426d7132cce9ed39e"
+  },
+  "SOURCE_LICENSE_MAP.json": {
+    "bytes": 592,
+    "sha256": "145dec58d1318a69a158fbd9ade50120d5efe9147131b469726434e44bea585a"
+  },
+  "THIRD_PARTY_NOTICES.md": {
+    "bytes": 470,
+    "sha256": "645ae5b5e6f0ce584cd3e363dcfeacf2dfa741067470140d3a757aad9db2460b"
+  },
+  "development-history/LOCAL-VERIFICATION.txt": {
+    "bytes": 755,
+    "sha256": "7be6a3bae7cb0e4ad667a37d485669b9886781abf42e7bda9ccec49fb338abb1"
+  },
+  "javascript/prompt_toolbar_layout.js": {
+    "bytes": 8559,
+    "sha256": "ffe8b85c155202a47910fcc41381a26627c9da7288b4a986ebf272804f6b787d"
+  },
+  "style.css": {
+    "bytes": 924,
+    "sha256": "1454affc01e3474ad24426b7e3045fd28426e4118b056d61172b3671d7073c18"
+  }
+}
