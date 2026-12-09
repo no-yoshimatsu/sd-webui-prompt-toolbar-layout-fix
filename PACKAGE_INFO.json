@@ -1,0 +1,55 @@
+{
+  "title": "Prompt Toolbar Layout Fix",
+  "distribution_folder": "sd-webui-prompt-toolbar-layout-fix",
+  "license": "AGPL-3.0-only",
+  "price_policy": "free independent optional patch",
+  "parent": "forge-prompt-toolbar-layout-fix-test2.zip; prior inner folder remained test1",
+  "source_files": [
+    {
+      "path": "javascript/prompt_toolbar_layout.js",
+      "sha256": "ffe8b85c155202a47910fcc41381a26627c9da7288b4a986ebf272804f6b787d",
+      "bytes": 8559,
+      "license": "AGPL-3.0-only",
+      "provenance": "project-authored optional PAIO layout/observer compatibility code; no upstream bundle included"
+    },
+    {
+      "path": "style.css",
+      "sha256": "1454affc01e3474ad24426b7e3045fd28426e4118b056d61172b3671d7073c18",
+      "bytes": 924,
+      "license": "AGPL-3.0-only",
+      "provenance": "project-authored optional PAIO layout/observer compatibility code; no upstream bundle included"
+    }
+  ],
+  "formal_compatibility": "Forge Neo target; primary trial is current EasyForgeNeo",
+  "support": "existing PAIO structure only; no guarantee for future UI replacements",
+  "input_evidence": {
+    "supplied_runtime": "main.entry.js",
+    "runtime_sha256": "47235e258f6f64bf5a9c2790dcbd18b7f5fb007f1a386ddab4cd1560866afbf4"
+  },
+  "retained_constraints": [
+    "no drawer/TIPO hard-coded layout coupling",
+    "no input/state/storage changes",
+    "upstream condition re-check",
+    "no global style-change layout scans",
+    "finite header cap"
+  ],
+  "local_validation": "check_test3.cjs passed; mock geometry/API only",
+  "source_metadata": {
+    "packaging_revision": "2026-10-11-TEST3",
+    "windows_tested": false
+  },
+  "name": "sd-webui-prompt-toolbar-layout-fix",
+  "release_version": "0.1.0",
+  "package_revision": "0.1.0",
+  "source_package": {
+    "zip": "forge-prompt-toolbar-layout-fix-test3.zip",
+    "sha256": "7dbb309ba83c6441ff951b02d1500b9693f40c8fd1f9dd784e18d77e5c9c877b",
+    "tested_build": "TEST3"
+  },
+  "runtime_files_unchanged": [
+    "javascript/prompt_toolbar_layout.js",
+    "style.css"
+  ],
+  "acceptance_basis": "The v0.1.0 ZIP and stable installation folder were verified on Windows on 2026-12-10 in AUTOMATIC1111, Stable Diffusion WebUI Forge, Forge Neo, and EasyForgeNeo. Positive and negative toolbars expanded and collapsed in narrow img2img layouts with no horizontal overflow. The distributed JavaScript and CSS are byte-identical to the tested TEST3 runtime.",
+  "support_scope": "See README.md for the WebUI version labels, tested operations, and limitations."
+}
