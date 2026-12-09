@@ -1,0 +1,9 @@
+TEST3 mock QA: actual controller applies/withdraws a finite folded height cap,
+reserves direct header group overflow, conditionally corrects negative margins and wraps categories.
+Tests cover missing/partial/hidden UI, tab becoming visible, main panel unfolding,
+document/shadow-root duplicate mount, source improvement, newly inserted group headers,
+unrelated DOM and own class/style suppression, ignored root-height-only observer changes,
+disconnect cleanup and missing ResizeObserver tolerance.
+No prompt content reads/writes, storage writes, wheel/scroll listeners or interval timers.
+JavaScript syntax and source/package hashes checked before distribution.
+Mock DOM geometry/API tests only. No real-host pixels or independent-patch wheel acceptance.
