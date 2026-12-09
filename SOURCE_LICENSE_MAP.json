@@ -1,0 +1,16 @@
+[
+  {
+    "path": "javascript/prompt_toolbar_layout.js",
+    "sha256": "ffe8b85c155202a47910fcc41381a26627c9da7288b4a986ebf272804f6b787d",
+    "bytes": 8559,
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored optional PAIO layout/observer compatibility code; no upstream bundle included"
+  },
+  {
+    "path": "style.css",
+    "sha256": "1454affc01e3474ad24426b7e3045fd28426e4118b056d61172b3671d7073c18",
+    "bytes": 924,
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored optional PAIO layout/observer compatibility code; no upstream bundle included"
+  }
+]
