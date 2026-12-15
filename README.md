@@ -2,6 +2,10 @@
 
 **配布版 · Release**　`v0.1.0`
 
+> 表示が不自然なときは、ブラウザーの翻訳メニューで「原文を表示」または元の言語を選んでください。
+>
+> If the text looks wrong, choose “Show original” or select the original language in your browser’s translation menu.
+
 Stable Diffusion WebUIのプロンプト編集拡張、Prompt All-in-One／Prompt All-in-One Neo向けの無料レイアウト修正パッチです。
 ウィンドウを狭めたりExtra Networks Drawerを開いたりしたときに、正・負のプロンプト欄でツールバーやカテゴリ欄が重なる、横にはみ出すといった表示崩れを直します。
 
