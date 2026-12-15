@@ -15,6 +15,19 @@ negative prompt areas when you narrow the window or open Extra Networks Drawer.
 
 ************************************************
 
+## 実演動画 · Video demos
+
+狭い画面で、正・負のプロンプト欄を折りたたんだときの下段ボタンと、展開したときに右へ見切れるカテゴリを比較します。Extra Networks Drawerを開いた場面も収録しています。
+
+The demo compares the lower toolbar and clipped category buttons in folded and expanded prompt fields, including with Extra Networks Drawer open.
+
+| 日本語版 | English |
+| --- | --- |
+| [![日本語のデモ動画](https://i.ytimg.com/vi/_uR4zos01uE/hqdefault.jpg)](https://youtu.be/_uR4zos01uE) | [![English demo video](https://i.ytimg.com/vi/u1qzOQAEssU/hqdefault.jpg)](https://youtu.be/u1qzOQAEssU) |
+| [YouTubeで実演を見る](https://youtu.be/_uR4zos01uE) | [Watch the demo on YouTube](https://youtu.be/u1qzOQAEssU) |
+
+************************************************
+
 ## 動作確認環境 · Tested environments
 
 配布版 `v0.1.0` に収録した実行ファイルは、Windowsで次の4環境で動作を確認しています。
