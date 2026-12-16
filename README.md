@@ -23,8 +23,8 @@ The demo compares the lower toolbar and clipped category buttons in folded and e
 
 | 日本語版 | English |
 | --- | --- |
-| [![日本語のデモ動画](https://i.ytimg.com/vi/_uR4zos01uE/hqdefault.jpg)](https://youtu.be/_uR4zos01uE) | [![English demo video](https://i.ytimg.com/vi/u1qzOQAEssU/hqdefault.jpg)](https://youtu.be/u1qzOQAEssU) |
-| [YouTubeで実演を見る](https://youtu.be/_uR4zos01uE) | [Watch the demo on YouTube](https://youtu.be/u1qzOQAEssU) |
+| [![日本語のデモ動画](https://i.ytimg.com/vi/_uR4zos01uE/hqdefault.jpg)](https://youtu.be/_uR4zos01uE) | [![English demo video](https://i.ytimg.com/vi/N2sreAaQAus/hqdefault.jpg)](https://youtu.be/N2sreAaQAus) |
+| [YouTubeで実演を見る](https://youtu.be/_uR4zos01uE) | [Watch the demo on YouTube](https://youtu.be/N2sreAaQAus) |
 
 ************************************************
 
