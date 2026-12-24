@@ -63,6 +63,12 @@ Install the matching prompt editor before applying the patch.
 - **Forge Neo / EasyForgeNeo**  
   [Prompt All-in-One Neo](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo)
 
+### Forge Neo 2.34での追加確認 · Additional Forge Neo 2.34 testing
+
+Windowsの公式Forge Neo 2.34とEasyForgeNeo（Forge Neo 2.34）で、配布版 `v0.1.0` の動作を確認しました。いずれも Prompt All-in-One Neo（コミット `2412df2960be2ddf01b1e97bceaeafcc9edb56b2`）を併用しています。
+
+The existing `v0.1.0` release was tested on Windows with official Forge Neo 2.34 and EasyForgeNeo running Forge Neo 2.34. Both setups used Prompt All-in-One Neo at commit `2412df2960be2ddf01b1e97bceaeafcc9edb56b2`.
+
 ### 確認した操作 · Tested workflows
 
 4環境の狭い画面で `img2img` の正・負プロンプトのヘッダーを開閉し、横にはみ出さないことを確認しました。
