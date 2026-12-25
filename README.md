@@ -69,6 +69,12 @@ Windowsの公式Forge Neo 2.34とEasyForgeNeo（Forge Neo 2.34）で、配布版
 
 The existing `v0.1.0` release was tested on Windows with official Forge Neo 2.34 and EasyForgeNeo running Forge Neo 2.34. Both setups used Prompt All-in-One Neo at commit `2412df2960be2ddf01b1e97bceaeafcc9edb56b2`.
 
+#### Prompt All-in-One Neo `acb891a6` の追加実機確認 · Additional testing with Prompt All-in-One Neo `acb891a6`
+
+WindowsのEasyForgeNeo（Forge Neo 2.34）で、幅700 CSS pxの `img2img` にて、正・負のプロンプト欄を個別に開閉しました。ツールバーは画面内に収まり、カテゴリ欄を開いてもページ全体の横はみ出しはありませんでした。この組み合わせの公式Forge Neo単体や、他の画面幅での結果とは区別しています。
+
+On Windows with EasyForgeNeo running Forge Neo 2.34, the positive and negative prompt panels were expanded and collapsed individually in `img2img` at 700 CSS px. The toolbars stayed within the viewport and the open category controls did not cause page-wide horizontal overflow. This check covers the stated host and viewport width.
+
 ### 確認した操作 · Tested workflows
 
 4環境の狭い画面で `img2img` の正・負プロンプトのヘッダーを開閉し、横にはみ出さないことを確認しました。
